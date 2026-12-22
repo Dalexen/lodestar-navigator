@@ -1,0 +1,6 @@
+<!-- document_pdf.svg: tab icon for PDF files. Original artwork. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"> <!-- Small square drawing area -->
+  <path d="M3 1h7l3 3v11H3z" fill="#fff" stroke="#333"/> <!-- Sheet of paper -->
+  <path d="M3 8h10v5H3z" fill="#c4473a"/> <!-- Red band -->
+  <text x="8" y="12" text-anchor="middle" font-family="sans-serif" font-size="4" font-weight="bold" fill="#fff">PDF</text> <!-- File type -->
+</svg> <!-- End of the icon -->

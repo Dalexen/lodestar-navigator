@@ -1,0 +1,38 @@
+<!DOCTYPE html> <!-- Modern standards mode -->
+<!-- start.html: the built-in home page, shown at about:lodestar. It loads nothing from the network. -->
+<html lang="en"> <!-- English page -->
+<head> <!-- Page settings -->
+  <meta charset="utf-8"> <!-- Text encoding -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src chrome:; img-src chrome:; form-action https://duckduckgo.com"> <!-- Allow only built-in files and the search form -->
+  <title>Lodestar Navigator: Start Page</title> <!-- Window title -->
+  <link rel="icon" href="chrome://branding/content/icon32.png"> <!-- Tab icon -->
+  <link rel="stylesheet" href="chrome://browser/skin/lodestar/start.css"> <!-- Page styles -->
+</head> <!-- End of the settings -->
+<body> <!-- Visible page -->
+  <header> <!-- Banner -->
+    <img src="chrome://branding/content/icon128.png" alt="" width="96" height="96"> <!-- Browser icon -->
+    <div> <!-- Banner text -->
+      <h1>Lodestar Navigator</h1> <!-- Browser name -->
+      <p>A steady star for the open web.</p> <!-- Tagline -->
+    </div> <!-- End of the banner text -->
+  </header> <!-- End of the banner -->
+  <hr> <!-- Divider -->
+  <main> <!-- Main content -->
+    <form action="https://duckduckgo.com/" method="get"> <!-- Search is sent only when submitted -->
+      <label for="q"><b>Search the Web:</b></label> <!-- Label for the search box -->
+      <input id="q" name="q" type="search" required autofocus> <!-- Search box -->
+      <button type="submit">Search</button> <!-- Send button -->
+    </form> <!-- End of the search form -->
+    <h2>Places to start</h2> <!-- Links heading -->
+    <ul> <!-- List of links -->
+      <li><a href="https://www.wikipedia.org/">Wikipedia</a>: the free encyclopedia</li> <!-- Reference -->
+      <li><a href="https://web.archive.org/">Wayback Machine</a>: visit the Web as it used to be</li> <!-- Web history -->
+      <li><a href="https://wiby.me/">Wiby</a>: a search engine for classic-style pages</li> <!-- Small web search -->
+      <li><a href="https://neocities.org/browse">Neocities</a>: personal home pages, still alive</li> <!-- Personal sites -->
+      <li><a href="https://info.cern.ch/">info.cern.ch</a>: home of the first website</li> <!-- First website -->
+    </ul> <!-- End of the links -->
+  </main> <!-- End of the main content -->
+  <hr> <!-- Divider -->
+  <footer>Built on Mozilla's open source Gecko engine. Lodestar Navigator is an independent project, not affiliated with Mozilla or Netscape.</footer> <!-- Credit and disclaimer -->
+</body> <!-- End of the page -->
+</html> <!-- End of the document -->

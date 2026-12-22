@@ -1,0 +1,6 @@
+<!-- Bookmarks: a book with a ribbon. Original artwork for Lodestar Navigator. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"> <!-- 28-unit drawing area -->
+  <path d="M4 3h19v22H4z" fill="#3b62a8" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Book cover -->
+  <path d="M7.5 3v22" stroke="#a9c1ee" stroke-width="1.5"/> <!-- Spine highlight -->
+  <path d="M14 3h6v13l-3-3-3 3z" fill="#e8b93e" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Golden ribbon -->
+</svg> <!-- End of the icon -->

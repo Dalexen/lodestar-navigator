@@ -1,0 +1,21 @@
+/* start.css: styles for the built-in home page. */
+body { /* Whole page. */
+  max-width: 640px; /* Comfortable line length. */
+  margin: 24px auto; /* Centre the page. */
+  padding: 0 16px; /* Space at the sides of small windows. */
+  background: #c0c0c0; /* Default page grey of the period. */
+  color: #000000; /* Black text. */
+  font: 16px/1.45 Times, "Times New Roman", serif; /* Default typeface of the period. */
+} /* End of the page. */
+header { display: flex; align-items: center; gap: 20px; } /* Put the icon beside the name. */
+h1 { margin: 0; font-size: 38px; } /* Large browser name. */
+h2 { margin: 24px 0 8px; font-size: 22px; } /* Section heading. */
+header p { margin: 4px 0 0; font-style: italic; } /* Tagline. */
+hr { margin: 18px 0; border: 0; border-top: 1px solid #808080; border-bottom: 1px solid #ffffff; } /* Etched line. */
+form { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; } /* One row that can wrap. */
+input { flex: 1; min-width: 180px; padding: 4px; border: 2px inset #dddddd; background: #ffffff; color: #000000; font: 14px Monaco, monospace; } /* Sunken search box. */
+button { padding: 3px 14px; border: 2px outset #eeeeee; background: #c0c0c0; color: #000000; font: 13px Geneva, sans-serif; } /* Raised button. */
+button:active { border-style: inset; } /* Press the button on click. */
+a { color: #0000ee; } /* Classic blue links. */
+a:visited { color: #551a8b; } /* Classic purple visited links. */
+footer { font-size: 13px; } /* Small print. */

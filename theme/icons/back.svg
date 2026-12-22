@@ -1,0 +1,5 @@
+<!-- Back: a teal arrow pointing left. Original artwork for Lodestar Navigator. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"> <!-- 28-unit drawing area -->
+  <path d="M2 14 14 3v6h12v10H14v6z" fill="#2aa7a0" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Arrow body with a dark outline -->
+  <path d="M5 13.5 12.5 6.6v3.9H24" fill="none" stroke="#b9f3ea" stroke-width="1.5"/> <!-- Light upper edge for a raised look -->
+</svg> <!-- End of the icon -->

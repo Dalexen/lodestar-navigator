@@ -1,0 +1,5 @@
+<!-- Downloads: an arrow dropping into a tray. Original artwork for Lodestar Navigator. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"> <!-- 28-unit drawing area -->
+  <path d="M11 2h6v9h5l-8 8-8-8h5z" fill="#3fae5a" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Down arrow -->
+  <path d="M2 17h4v5h16v-5h4v9H2z" fill="#b8bcc6" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Tray -->
+</svg> <!-- End of the icon -->

@@ -1,0 +1,18 @@
+<!-- Throbber at rest: the guiding star over the sea. Original artwork for Lodestar Navigator. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"> <!-- Square drawing area -->
+  <defs> <!-- Reusable paints -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"> <!-- Sky colours from top to bottom -->
+      <stop offset="0" stop-color="#07122e"/> <!-- Navy at the top -->
+      <stop offset="1" stop-color="#1f8a8c"/> <!-- Teal at the horizon -->
+    </linearGradient> <!-- End of the sky colours -->
+  </defs> <!-- End of the paints -->
+  <rect width="64" height="64" fill="url(#sky)"/> <!-- Sky -->
+  <circle cx="12" cy="12" r="1" fill="#fff"/> <!-- Small star, upper left -->
+  <circle cx="53" cy="17" r="1.2" fill="#fff"/> <!-- Small star, upper right -->
+  <circle cx="9" cy="30" r=".8" fill="#fff"/> <!-- Small star, left -->
+  <path d="M0 50q32-14 64 0v14H0z" fill="#062a40"/> <!-- Curved sea -->
+  <path d="M23 48h18M26 53h12M29 58h6" stroke="#ffe9a8" stroke-width="1.5"/> <!-- Reflection on the water -->
+  <path d="m32 25 11-11-7 15 7 11-11-7-11 7 7-11-7-15z" fill="#9fd8d4"/> <!-- Diagonal points -->
+  <path d="m32 4 4 19 19 4-19 4-4 19-4-19-19-4 19-4z" fill="#fff"/> <!-- Main points -->
+  <circle cx="32" cy="27" r="2.6" fill="#ffd35c"/> <!-- Golden centre -->
+</svg> <!-- End of the throbber -->

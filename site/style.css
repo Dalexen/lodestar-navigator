@@ -1,0 +1,48 @@
+/* style.css: gives the website the same raised grey look as the browser. */
+* { box-sizing: border-box; } /* Count borders and padding in every width. */
+html { scroll-behavior: smooth; } /* Glide to sections. */
+body { /* Whole page. */
+  max-width: 860px; /* Comfortable width. */
+  margin: 24px auto; /* Centre the page. */
+  border: 2px outset #eeeeee; /* Raised window edge. */
+  background: #c0c0c0; /* Classic grey. */
+  color: #000000; /* Black text. */
+  font: 17px/1.5 Times, "Times New Roman", serif; /* Default typeface of the period. */
+} /* End of the page. */
+html { background: #0b3a53; } /* Sea blue behind the window. */
+.skip { position: absolute; left: -999px; } /* Hide the shortcut until it is used. */
+.skip:focus { left: 8px; top: 8px; padding: 6px; background: #ffffff; } /* Show it for keyboard users. */
+header { /* Banner. */
+  display: flex; /* Icon beside the text. */
+  align-items: center; /* Line up their middles. */
+  gap: 20px; /* Space between them. */
+  padding: 24px; /* Space inside. */
+  background: linear-gradient(#07122e, #1f8a8c); /* Night sky from the icon. */
+  color: #ffffff; /* White text. */
+} /* End of the banner. */
+h1 { margin: 0; font-size: clamp(32px, 7vw, 52px); line-height: 1.05; } /* Name that shrinks on phones. */
+header p { margin: 8px 0 0; font-size: 20px; font-style: italic; } /* Tagline. */
+nav { display: flex; flex-wrap: wrap; gap: 4px; padding: 5px; border-bottom: 2px groove #ffffff; } /* Toolbar of links. */
+nav a { padding: 6px 14px; border: 2px outset #eeeeee; color: #000000; font: 14px Geneva, Verdana, sans-serif; text-decoration: none; } /* Links that look like buttons. */
+nav a:active, .button:active { border-style: inset; } /* Press buttons on click. */
+main { padding: 24px; } /* Space around the content. */
+figure { margin: 0 0 28px; } /* Space below the picture. */
+figure img { display: block; width: 100%; height: auto; border: 2px inset #eeeeee; } /* Sunken picture frame. */
+figcaption { margin-top: 6px; text-align: center; font-size: 14px; } /* Small centred caption. */
+section { margin-bottom: 32px; scroll-margin-top: 12px; } /* Space between sections. */
+h2 { margin: 0 0 12px; padding: 3px 10px; background: #000080; color: #ffffff; font: bold 17px/1.5 Geneva, Verdana, sans-serif; } /* Navy title bars. */
+h3 { margin: 20px 0 6px; font-size: 19px; } /* Smaller headings. */
+li { margin-bottom: 8px; } /* Space between list items. */
+a { color: #0000cc; } /* Classic blue links, dark enough to read on grey. */
+a:visited { color: #551a8b; } /* Classic purple visited links. */
+nav a:visited, .button:visited { color: #000000; } /* Buttons keep black text. */
+a:focus-visible { outline: 2px dotted #000000; outline-offset: 2px; } /* Clear keyboard focus. */
+.choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; } /* Two builds, stacked on phones. */
+.button { display: block; padding: 16px; border: 3px outset #eeeeee; color: #000000; text-align: center; text-decoration: none; font-family: Geneva, Verdana, sans-serif; } /* Large download button. */
+.button:hover { background: #cccccc; } /* Lighten under the pointer. */
+.button b { display: block; font-size: 20px; } /* Build name on its own line. */
+.button span { font-size: 14px; } /* Smaller details. */
+footer { padding: 12px 24px; border-top: 2px groove #ffffff; font-size: 14px; } /* Small print. */
+footer p { margin: 4px 0; } /* Tight small print. */
+@media (max-width: 900px) { body { margin: 0; } } /* Use the full width on small screens. */
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } } /* Respect reduced motion. */

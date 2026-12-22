@@ -1,0 +1,5 @@
+# VERSION: the version numbers used by every script.
+# Lodestar's own version.
+LODESTAR=1.0.0
+# Firefox version it is built from.
+FIREFOX=153.9.0esr

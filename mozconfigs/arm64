@@ -1,0 +1,4 @@
+# arm64: build settings for Apple silicon Macs.
+. "$LODESTAR_ROOT/mozconfigs/common" # Start with the shared settings.
+ac_add_options --target=aarch64-apple-darwin # Produce Apple silicon code.
+mk_add_options MOZ_OBJDIR=@TOPSRCDIR@/obj-lodestar-arm64 # Keep Apple silicon output in its own folder.

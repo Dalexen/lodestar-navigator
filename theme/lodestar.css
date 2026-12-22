@@ -1,0 +1,248 @@
+/* lodestar.css: gives the browser window its mid-1990s look. */
+/* It loads after Mozilla's own styles, so equal selectors here win. */
+
+@namespace html url("http://www.w3.org/1999/xhtml"); /* Lets html|input match HTML elements inside the window. */
+
+:root { /* Shared colours for the whole window. */
+  --ls-face: #c0c0c0; /* Classic grey used for every panel. */
+  --ls-light: #ffffff; /* Bright bevel edge. */
+  --ls-soft: #dfdfdf; /* Softer inner bevel edge. */
+  --ls-shade: #808080; /* Dark bevel edge. */
+  --ls-dark: #000000; /* Darkest edge and text. */
+  --ls-raised: inset 1px 1px var(--ls-light), inset -1px -1px var(--ls-shade); /* Bevel that looks raised. */
+  --ls-sunken: inset 1px 1px var(--ls-shade), inset -1px -1px var(--ls-light); /* Bevel that looks pressed in. */
+  --toolbar-background-color: var(--ls-face) !important; /* Tell Firefox's toolbars to use the grey. */
+  --toolbar-text-color: var(--ls-dark) !important; /* Black toolbar text. */
+  --toolbarbutton-icon-fill: var(--ls-dark) !important; /* Black for Firefox's one-colour icons. */
+  --toolbarbutton-border-radius: 0px !important; /* Square buttons. */
+  --tab-border-radius: 0px !important; /* Square tabs. */
+  --urlbar-border-radius: 0px !important; /* Square address box. */
+  --urlbar-background-color: #ffffff !important; /* White address box. */
+  --urlbar-text-color: #000000 !important; /* Black address text. */
+  --urlbar-min-height: 24px !important; /* Shorter address box. */
+  --tab-min-height: 24px !important; /* Shorter tabs. */
+  --tab-background-color-selected: var(--ls-face) !important; /* The open tab blends into the panel. */
+  --tab-text-color-selected: var(--ls-dark) !important; /* Black text on the open tab. */
+  color-scheme: light !important; /* Keep the window light even in dark mode. */
+} /* End of the shared colours. */
+
+#navigator-toolbox { /* The box that holds every toolbar. */
+  background: var(--ls-face) !important; /* Grey background. */
+  color: var(--ls-dark) !important; /* Black text. */
+  border-bottom: 1px solid var(--ls-shade) !important; /* Line above the page. */
+  font: 11px Geneva, "Lucida Grande", sans-serif !important; /* Small period typeface that macOS still ships. */
+} /* End of the toolbox. */
+
+#nav-bar { order: 1; } /* Main buttons come first. */
+#PersonalToolbar { order: 2; } /* Bookmarks come second. */
+#TabsToolbar { order: 3; } /* Tabs sit next to the page. */
+
+#nav-bar, /* The main toolbar... */
+#PersonalToolbar, /* ...the bookmarks toolbar... */
+#TabsToolbar { /* ...and the tab strip share one look. */
+  appearance: none !important; /* Turn off the native macOS drawing. */
+  background: var(--ls-face) !important; /* Grey background. */
+  color: var(--ls-dark) !important; /* Black text. */
+  border: 0 !important; /* Remove modern borders. */
+  box-shadow: var(--ls-raised) !important; /* Raised panel edge. */
+  padding: 2px 4px 2px 14px !important; /* Leave room for the grip on the left. */
+  position: relative !important; /* Lets the grip be placed inside. */
+} /* End of the shared toolbar look. */
+
+#nav-bar::before, /* Grip on the main toolbar... */
+#PersonalToolbar::before { /* ...and on the bookmarks toolbar. */
+  content: ""; /* Create an empty box to paint. */
+  position: absolute; /* Take it out of the button layout. */
+  inset: 3px auto 3px 3px; /* Pin it to the left edge. */
+  width: 7px; /* Narrow strip. */
+  box-shadow: var(--ls-raised); /* Raised strip edge. */
+  background: repeating-linear-gradient(135deg, var(--ls-shade) 0 1px, transparent 1px 3px); /* Diagonal ribbing. */
+} /* End of the grips. */
+
+#nav-bar-customization-target { /* The area that holds the buttons and address box. */
+  flex-wrap: wrap !important; /* Allow a second row. */
+  align-items: center !important; /* Centre items in each row. */
+} /* End of the button area. */
+
+#lodestar-row-break { /* Invisible item that ends the first row. */
+  order: 10; /* Place it after every button. */
+  flex: 0 0 100% !important; /* Take a whole row, which pushes later items down. */
+  height: 1px; /* Thin enough to act as a groove. */
+  margin-block: 2px; /* Small gap around the groove. */
+  background: var(--ls-shade); /* Dark groove. */
+  box-shadow: 0 1px var(--ls-light); /* Light edge below the groove. */
+} /* End of the row break. */
+
+#lodestar-location-label { /* The word before the address box. */
+  order: 11; /* First item on the second row. */
+  margin: 0 6px 0 2px !important; /* Space around the word. */
+  font-weight: bold; /* Match the old bold label. */
+} /* End of the address label. */
+
+#urlbar-container { /* The area that holds the address box. */
+  order: 12; /* Second item on the second row. */
+  flex: 1 1 200px !important; /* Fill the rest of the row. */
+  min-width: 200px !important; /* Never shrink to nothing. */
+  margin: 1px 6px 1px 0 !important; /* Space around the box. */
+} /* End of the address area. */
+
+.urlbar { font-size: 12px !important; } /* Period-sized address text. */
+
+.urlbar-background { /* The painted part of the address box. */
+  background: #ffffff !important; /* White paper. */
+  border: 0 !important; /* No modern border. */
+  outline: 0 !important; /* No blue focus ring. */
+  border-radius: 0 !important; /* Square corners. */
+  box-shadow: inset 1px 1px var(--ls-shade), inset 2px 2px var(--ls-dark), inset -1px -1px var(--ls-light) !important; /* Sunken box. */
+} /* End of the address box paint. */
+
+.urlbar[focused] > .urlbar-background { box-shadow: inset 0 0 0 2px #000080 !important; } /* Navy frame shows keyboard focus. */
+
+#nav-bar toolbarbutton.toolbarbutton-1 { /* Every button in the main toolbar. */
+  flex-direction: column !important; /* Put the label under the icon. */
+  align-items: center !important; /* Centre both. */
+  justify-content: center !important; /* Centre vertically too. */
+  min-width: 52px !important; /* Even button widths. */
+  margin: 0 1px !important; /* Small gaps between buttons. */
+  padding: 3px 4px !important; /* Space inside the button. */
+  border-radius: 0 !important; /* Square corners. */
+  background: transparent !important; /* Flat until pointed at. */
+} /* End of the main buttons. */
+
+#nav-bar toolbarbutton.toolbarbutton-1:not([disabled]):hover { box-shadow: var(--ls-raised) !important; } /* Raise the button under the pointer. */
+#nav-bar toolbarbutton.toolbarbutton-1:not([disabled]):hover:active, /* Press the button on click... */
+#nav-bar toolbarbutton.toolbarbutton-1[open] { box-shadow: var(--ls-sunken) !important; } /* ...and while its menu is open. */
+#nav-bar toolbarbutton.toolbarbutton-1:focus-visible { outline: 1px dotted var(--ls-dark) !important; outline-offset: -4px !important; } /* Dotted keyboard focus frame. */
+
+#nav-bar .toolbarbutton-1 > .toolbarbutton-icon, /* Plain button icons... */
+#nav-bar .toolbarbutton-1 > .toolbarbutton-badge-stack, /* ...icons that can show a badge... */
+#nav-bar .toolbarbutton-1 > .toolbarbutton-badge-stack > .toolbarbutton-icon, /* ...and the image in such a badge... */
+#nav-bar .toolbarbutton-1 > .toolbarbutton-animatable-box { /* ...plus Firefox's animated icons. */
+  width: 28px !important; /* Large icon width. */
+  height: 28px !important; /* Large icon height. */
+  padding: 0 !important; /* No extra space. */
+  margin: 0 !important; /* No extra space outside. */
+  background: transparent !important; /* No modern hover tint. */
+  outline: 0 !important; /* No modern outline. */
+} /* End of the icon sizes. */
+
+#nav-bar .toolbarbutton-1 > .toolbarbutton-text { /* The label under each icon. */
+  display: block !important; /* Firefox hides labels, so show them. */
+  padding: 1px 0 0 !important; /* Small gap under the icon. */
+  margin: 0 !important; /* No extra space outside. */
+  min-height: 0 !important; /* Undo Firefox's icon-height text box. */
+  background: transparent !important; /* No modern hover tint. */
+  font-size: 10px !important; /* Small label text. */
+  line-height: 12px !important; /* Tight line. */
+} /* End of the labels. */
+
+#nav-bar-customization-target > .toolbarbutton-1 > .toolbarbutton-text { max-width: 90px; overflow: hidden; text-overflow: ellipsis; } /* Shorten very long labels. */
+
+#nav-bar .toolbarbutton-1, /* Keep main buttons... */
+#PersonalToolbar .bookmark-item { opacity: 1 !important; } /* ...and bookmarks at full strength in background windows. */
+#nav-bar .toolbarbutton-1[disabled] { opacity: 1 !important; } /* Firefox fades the whole button, which old browsers did not. */
+#nav-bar .toolbarbutton-1[disabled] > .toolbarbutton-icon, /* Unavailable icons... */
+#nav-bar .toolbarbutton-1[disabled] > .toolbarbutton-animatable-box { filter: grayscale(1) opacity(.55); } /* ...turn grey. */
+#nav-bar .toolbarbutton-1[disabled] > .toolbarbutton-text { color: var(--ls-shade) !important; text-shadow: 1px 1px var(--ls-light); } /* Etched label on unavailable buttons. */
+
+#back-button { list-style-image: url("chrome://browser/skin/lodestar/back.svg") !important; } /* Back icon. */
+#forward-button { list-style-image: url("chrome://browser/skin/lodestar/forward.svg") !important; } /* Forward icon. */
+#home-button { list-style-image: url("chrome://browser/skin/lodestar/home.svg") !important; } /* Home icon. */
+#print-button { list-style-image: url("chrome://browser/skin/lodestar/print.svg") !important; } /* Print icon. */
+#lodestar-search-button { list-style-image: url("chrome://browser/skin/lodestar/search.svg") !important; } /* Search icon. */
+#lodestar-security-button { list-style-image: url("chrome://browser/skin/lodestar/security.svg") !important; } /* Security icon. */
+#bookmarks-menu-button { list-style-image: url("chrome://browser/skin/lodestar/bookmarks.svg") !important; } /* Bookmarks icon. */
+#downloads-button { list-style-image: url("chrome://browser/skin/lodestar/downloads.svg") !important; } /* Downloads icon. */
+#reload-button { list-style-image: url("chrome://browser/skin/lodestar/reload.svg") !important; } /* Reload icon. */
+#stop-button { list-style-image: url("chrome://browser/skin/lodestar/stop.svg") !important; } /* Stop icon. */
+
+#reload-button > .toolbarbutton-icon, /* Show the plain Reload icon... */
+#stop-button > .toolbarbutton-icon { display: block !important; } /* ...and the plain Stop icon. */
+#reload-button > .toolbarbutton-animatable-box, /* Hide Firefox's Reload animation... */
+#stop-button > .toolbarbutton-animatable-box { display: none !important; } /* ...and its Stop animation. */
+
+#lodestar-throbber { /* The animated star at the right end. */
+  appearance: none !important; /* No native drawing. */
+  align-self: center; /* Centre it beside both rows. */
+  width: 60px; /* Square width. */
+  height: 60px; /* Square height. */
+  margin: 2px 4px !important; /* Space around it. */
+  padding: 3px !important; /* Frame thickness. */
+  box-shadow: var(--ls-raised) !important; /* Raised frame. */
+  list-style-image: url("chrome://browser/skin/lodestar/throbber.svg"); /* Still picture. */
+} /* End of the star. */
+
+#lodestar-throbber[busy] { list-style-image: url("chrome://browser/skin/lodestar/throbber-busy.svg"); } /* Moving picture while a page loads. */
+#lodestar-throbber:hover:active { box-shadow: var(--ls-sunken) !important; } /* Press the frame on click. */
+#lodestar-throbber > .toolbarbutton-icon { width: 54px !important; height: 54px !important; margin: 0 !important; padding: 0 !important; } /* Fill the frame. */
+#lodestar-throbber > .toolbarbutton-text { display: none !important; } /* The star needs no label. */
+
+@media (prefers-reduced-motion: reduce) { /* Respect the macOS Reduce Motion setting. */
+  #lodestar-throbber[busy] { list-style-image: url("chrome://browser/skin/lodestar/throbber.svg"); } /* Keep the star still. */
+} /* End of the reduced motion rule. */
+
+#PersonalToolbar .bookmark-item { /* Bookmarks in the personal toolbar. */
+  border-radius: 0 !important; /* Square corners. */
+  margin: 0 1px !important; /* Small gaps. */
+  padding: 2px 6px !important; /* Space inside. */
+  background: transparent !important; /* No modern tint. */
+} /* End of the bookmarks. */
+
+#PersonalToolbar .bookmark-item:hover { box-shadow: var(--ls-raised); } /* Raise the bookmark under the pointer. */
+#PersonalToolbar .bookmark-item:hover:active { box-shadow: var(--ls-sunken); } /* Press it on click. */
+
+.tab-background { /* The painted part of each tab. */
+  margin-block: 2px 0 !important; /* Let tabs rest on the page edge. */
+  border-radius: 0 !important; /* Square corners. */
+  outline: 0 !important; /* No modern outline. */
+  background: #a8a8a8 !important; /* Darker grey for tabs in the back. */
+  box-shadow: inset 1px 1px var(--ls-light), inset -1px 0 var(--ls-shade) !important; /* Raised on three sides. */
+} /* End of the tab paint. */
+
+.tab-background[selected] { background: var(--ls-face) !important; } /* The open tab matches the panel. */
+.tabbrowser-tab, /* Black text on every tab... */
+.tab-content, /* ...including its inner box... */
+.tab-label, /* ...its title... */
+.tab-close-button { color: var(--ls-dark) !important; } /* ...and its close button, in private windows too. */
+.tabbrowser-tab[selected] .tab-label { font-weight: bold; } /* Bold title on the open tab. */
+.tab-label-container { opacity: 1 !important; } /* Keep background tab titles readable. */
+
+#statuspanel { visibility: hidden !important; } /* Replace the floating link bubble with a real status bar. */
+
+#lodestar-status-bar { /* The strip along the bottom. */
+  align-items: stretch; /* Give all cells the same height. */
+  height: 22px; /* Period height. */
+  padding: 2px; /* Space around the cells. */
+  gap: 2px; /* Space between the cells. */
+  background: var(--ls-face); /* Grey background. */
+  color: var(--ls-dark); /* Black text. */
+  border-top: 1px solid var(--ls-light); /* Light top edge. */
+  font: 11px Geneva, "Lucida Grande", sans-serif; /* Same small typeface. */
+} /* End of the strip. */
+
+:root[inDOMFullscreen] #lodestar-status-bar, /* Hide the strip for full-screen video... */
+:root[chromehidden~="status"] #lodestar-status-bar { display: none; } /* ...and in popups that ask for no status bar. */
+
+.lodestar-cell { box-shadow: var(--ls-sunken); padding: 0 6px; align-items: center; overflow: hidden; } /* A sunken cell. */
+.lodestar-cell > label { margin: 0; } /* Text sits directly in its cell. */
+
+#lodestar-lock { /* The padlock cell. */
+  appearance: none; /* No native drawing. */
+  margin: 0; /* No outer space. */
+  min-width: 26px; /* Room for the lock. */
+  list-style-image: url("chrome://browser/skin/lodestar/unlocked.svg"); /* Open lock by default. */
+} /* End of the padlock cell. */
+
+#lodestar-lock[secure] { list-style-image: url("chrome://browser/skin/lodestar/security.svg"); } /* Closed lock on encrypted pages. */
+#lodestar-lock > .toolbarbutton-icon { width: 14px; height: 14px; margin: 0; } /* Small lock. */
+#lodestar-lock > .toolbarbutton-text { display: none; } /* No visible label. */
+
+#lodestar-progress { width: 110px; } /* Width of the loading meter. */
+#lodestar-progress-fill { /* The moving part of the meter. */
+  height: 10px; /* Thinner than its cell. */
+  width: 0; /* Empty when idle. */
+  background: repeating-linear-gradient(90deg, #000080 0 7px, transparent 7px 9px); /* Navy blocks. */
+} /* End of the meter fill. */
+
+#lodestar-status-text { flex: 1; min-width: 0; } /* The message takes the remaining width. */
+#lodestar-status-label { flex: 1; min-width: 0; } /* Long addresses are cropped, not widened. */

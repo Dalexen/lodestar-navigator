@@ -1,0 +1,7 @@
+<!-- Reload: a page with a circular arrow. Original artwork for Lodestar Navigator. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"> <!-- 28-unit drawing area -->
+  <path d="M5 2h13l5 5v19H5z" fill="#fff" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Sheet of paper -->
+  <path d="M18 2v5h5" fill="#cfd6e4" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Folded corner -->
+  <path d="M18.5 15a4.8 4.8 0 1 1-1.6-3.6" fill="none" stroke="#2456b8" stroke-width="2.4"/> <!-- Open circle of the arrow -->
+  <path d="M19.6 8.6v5h-5z" fill="#2456b8"/> <!-- Arrow head -->
+</svg> <!-- End of the icon -->

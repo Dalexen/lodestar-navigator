@@ -1,0 +1,93 @@
+<!DOCTYPE html> <!-- Modern standards mode -->
+<!-- index.html: the Lodestar Navigator website. It needs no scripts, cookies or outside files. -->
+<html lang="en"> <!-- English page -->
+<head> <!-- Page settings -->
+  <meta charset="utf-8"> <!-- Text encoding -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Fit phone screens -->
+  <title>Lodestar Navigator: a retro browser for Mac</title> <!-- Tab title and search result title -->
+  <meta name="description" content="A free, open source macOS browser with the look of the 1990s Web and Mozilla's modern Gecko engine. For Intel and Apple silicon Macs."> <!-- Search result text -->
+  <meta property="og:title" content="Lodestar Navigator"> <!-- Title for shared links -->
+  <meta property="og:description" content="The 1990s Web look, with a modern Gecko engine. For Intel and Apple silicon Macs."> <!-- Text for shared links -->
+  <meta property="og:image" content="https://lodestar-navigator.pages.dev/screenshot.png"> <!-- Picture for shared links -->
+  <link rel="icon" href="icon.png"> <!-- Tab icon -->
+  <link rel="stylesheet" href="style.css"> <!-- Page styles -->
+</head> <!-- End of the settings -->
+<body> <!-- Visible page -->
+  <a class="skip" href="#main">Skip to content</a> <!-- Shortcut for keyboard users -->
+  <header> <!-- Banner -->
+    <img src="icon.png" alt="" width="112" height="112"> <!-- Browser icon -->
+    <div> <!-- Banner text -->
+      <h1>Lodestar Navigator</h1> <!-- Product name -->
+      <p>The Web as it looked in the 90s, running on a modern engine.</p> <!-- Tagline -->
+    </div> <!-- End of the banner text -->
+  </header> <!-- End of the banner -->
+  <nav aria-label="Main"> <!-- Links to each section -->
+    <a href="#download">Download</a> <!-- Go to downloads -->
+    <a href="#features">Features</a> <!-- Go to features -->
+    <a href="#install">Install</a> <!-- Go to install steps -->
+    <a href="https://github.com/Dalexen/lodestar-navigator">Source code</a> <!-- Go to GitHub -->
+  </nav> <!-- End of the section links -->
+  <main id="main"> <!-- Main content -->
+    <figure> <!-- Picture of the browser -->
+      <img src="screenshot.png" alt="A Lodestar Navigator window with grey raised toolbars, large labelled buttons, a separate Location row and a status bar"> <!-- Real screenshot -->
+      <figcaption>Lodestar Navigator 1.0.0 on macOS</figcaption> <!-- Picture caption -->
+    </figure> <!-- End of the picture -->
+
+    <section id="download"> <!-- Downloads -->
+      <h2>Download</h2> <!-- Section heading -->
+      <div class="choices"> <!-- The two builds side by side -->
+        <a class="button" href="https://github.com/Dalexen/lodestar-navigator/releases/download/v1.0.0/Lodestar-Navigator-1.0.0-arm64.zip"> <!-- Apple silicon build -->
+          <b>Apple silicon</b> <!-- Build name -->
+          <span>M1 and later, @ARM_SIZE@</span> <!-- Which Macs and how big -->
+        </a> <!-- End of the Apple silicon build -->
+        <a class="button" href="https://github.com/Dalexen/lodestar-navigator/releases/download/v1.0.0/Lodestar-Navigator-1.0.0-x86_64.zip"> <!-- Intel build -->
+          <b>Intel</b> <!-- Build name -->
+          <span>64-bit Intel Macs, @INTEL_SIZE@</span> <!-- Which Macs and how big -->
+        </a> <!-- End of the Intel build -->
+      </div> <!-- End of the builds -->
+      <p>Not sure which Mac you have? Open the Apple menu and choose <b>About This Mac</b>. If it says Chip, get Apple silicon. If it says Processor, get Intel.</p> <!-- Help choosing -->
+      <p>Needs macOS 10.15 Catalina or later. <a href="https://github.com/Dalexen/lodestar-navigator/releases">All versions and checksums</a></p> <!-- Requirements and other files -->
+    </section> <!-- End of the downloads -->
+
+    <section id="features"> <!-- Features -->
+      <h2>What you get</h2> <!-- Section heading -->
+      <ul> <!-- Feature list -->
+        <li><b>Big labelled buttons.</b> Back, Forward, Reload, Home, Search, Print and Security, all in raised grey.</li> <!-- Toolbar -->
+        <li><b>A star that turns while pages load.</b> Meteors included.</li> <!-- Animated star -->
+        <li><b>A real status bar.</b> Link addresses, loading progress and a padlock, always in view.</li> <!-- Status bar -->
+        <li><b>A modern engine.</b> Built from Mozilla's Firefox 153.9 ESR source, so current websites and Firefox add-ons work.</li> <!-- Engine -->
+        <li><b>No usage reports.</b> Firefox telemetry, studies, sponsored content and AI features are off by default.</li> <!-- Privacy -->
+      </ul> <!-- End of the feature list -->
+    </section> <!-- End of the features -->
+
+    <section id="install"> <!-- Install steps -->
+      <h2>Install</h2> <!-- Section heading -->
+      <ol> <!-- Steps in order -->
+        <li>Open the downloaded zip file and move <b>Lodestar Navigator</b> to your Applications folder.</li> <!-- Step 1 -->
+        <li>Open it once. macOS will say it can't check the app, because this project isn't registered with Apple.</li> <!-- Step 2 -->
+        <li>If you trust this project, open <b>System Settings &gt; Privacy &amp; Security</b>, scroll down and choose <b>Open Anyway</b>.</li> <!-- Step 3 -->
+      </ol> <!-- End of the steps -->
+      <h3>Before you switch</h3> <!-- Limits heading -->
+      <ul> <!-- Known limits -->
+        <li><b>It doesn't update itself.</b> Browsers need regular security fixes, so check the <a href="https://github.com/Dalexen/lodestar-navigator/releases">releases page</a> for new versions.</li> <!-- Updates limit -->
+        <li><b>Google's list of dangerous sites isn't included,</b> so you won't get those warnings.</li> <!-- Safe Browsing limit -->
+        <li><b>Some paid video services may not play,</b> because they only accept browsers they have approved.</li> <!-- DRM limit -->
+      </ul> <!-- End of the limits -->
+      <p>We suggest keeping your usual browser for banking and other sensitive sites.</p> <!-- Advice -->
+    </section> <!-- End of the install steps -->
+    <section id="privacy"> <!-- Privacy -->
+      <h2>Privacy</h2> <!-- Section heading -->
+      <p>This project has no servers and collects nothing about you. This website has no cookies, scripts or trackers.</p> <!-- What we collect -->
+      <p>The browser itself still contacts some outside services, as Firefox does. For example, it gets add-ons and security lists from Mozilla, and it sends searches to the search engine you choose. Firefox's usage reports and studies are turned off by default.</p> <!-- What the browser contacts -->
+    </section> <!-- End of privacy -->
+
+    <section id="terms"> <!-- Terms -->
+      <h2>Terms</h2> <!-- Section heading -->
+      <p>You can use, copy, change and share Lodestar Navigator for free under the <a href="https://www.mozilla.org/MPL/2.0/">Mozilla Public License 2.0</a>. It comes with no warranty.</p> <!-- License summary -->
+    </section> <!-- End of terms -->
+  </main> <!-- End of the main content -->
+  <footer> <!-- Page footer -->
+    <p>Lodestar Navigator is an independent project. It is not made or endorsed by Mozilla or Netscape. Firefox is a trademark of the Mozilla Foundation.</p> <!-- Disclaimer -->
+  </footer> <!-- End of the footer -->
+</body> <!-- End of the page -->
+</html> <!-- End of the document -->

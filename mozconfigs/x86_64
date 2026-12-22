@@ -1,0 +1,4 @@
+# x86_64: build settings for Intel Macs.
+. "$LODESTAR_ROOT/mozconfigs/common" # Start with the shared settings.
+ac_add_options --target=x86_64-apple-darwin # Produce Intel code.
+mk_add_options MOZ_OBJDIR=@TOPSRCDIR@/obj-lodestar-x86_64 # Keep Intel output in its own folder.

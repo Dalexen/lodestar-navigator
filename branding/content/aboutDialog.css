@@ -1,0 +1,5 @@
+/* aboutDialog.css: colours and spacing for the About window. */
+#aboutDialogContainer { background-color: #c0c0c0; color: #000000; color-scheme: light; } /* Classic grey window. */
+#rightBox { background-size: 100% auto; background-repeat: no-repeat; margin-inline: 30px; padding-top: 64px; } /* Leave room for the name above the text. */
+#rightBox { -moz-context-properties: fill; fill: #000000; } /* Draw the name in black. */
+#bottomBox { padding: 15px 10px; background-color: #d4d4d4; } /* Slightly lighter strip for the links. */

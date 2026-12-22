@@ -1,0 +1,6 @@
+<!-- Stop: a red octagon with a bar. Original artwork for Lodestar Navigator. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"> <!-- 28-unit drawing area -->
+  <path d="M9 2h10l7 7v10l-7 7H9l-7-7V9z" fill="#d23a32" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Octagonal sign -->
+  <path d="M9.7 4h8.6L24 9.8" fill="none" stroke="#ffb3a8" stroke-width="1.5"/> <!-- Light upper edge -->
+  <path d="M8 12h12v4H8z" fill="#fff"/> <!-- White bar -->
+</svg> <!-- End of the icon -->

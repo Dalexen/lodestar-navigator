@@ -1,0 +1,12 @@
+  <!-- Lodestar status bar: security lock, loading meter and message -->
+  <hbox id="lodestar-status-bar" class="chrome-block" role="status" aria-live="off"> <!-- The whole strip; quiet for screen readers -->
+    <hbox class="lodestar-cell"> <!-- Lock cell -->
+      <toolbarbutton id="lodestar-lock" aria-label="Page security"/> <!-- Opens the security details -->
+    </hbox> <!-- End of the lock cell -->
+    <hbox id="lodestar-progress" class="lodestar-cell"> <!-- Loading meter cell -->
+      <box id="lodestar-progress-fill"/> <!-- Moving part of the meter -->
+    </hbox> <!-- End of the meter cell -->
+    <hbox id="lodestar-status-text" class="lodestar-cell"> <!-- Message cell -->
+      <label id="lodestar-status-label" crop="end" flex="1" value=""/> <!-- Link address or loading message -->
+    </hbox> <!-- End of the message cell -->
+  </hbox> <!-- End of the status bar -->

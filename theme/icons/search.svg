@@ -1,0 +1,7 @@
+<!-- Search: a magnifying glass. Original artwork for Lodestar Navigator. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"> <!-- 28-unit drawing area -->
+  <path d="m17 17 8 8" stroke="#1b1b1b" stroke-width="5" stroke-linecap="round"/> <!-- Dark outline of the handle -->
+  <path d="m17 17 8 8" stroke="#d9a13b" stroke-width="2.6" stroke-linecap="round"/> <!-- Golden handle -->
+  <circle cx="11" cy="11" r="8" fill="#bfe6f5" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Glass lens -->
+  <path d="M6.5 11A4.5 4.5 0 0 1 11 6.5" fill="none" stroke="#fff" stroke-width="2"/> <!-- Reflection on the lens -->
+</svg> <!-- End of the icon -->

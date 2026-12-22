@@ -1,0 +1,7 @@
+<!-- Home: a small house. Original artwork for Lodestar Navigator. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28"> <!-- 28-unit drawing area -->
+  <path d="M6 13v12h16V13" fill="#f6e3b0" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Walls -->
+  <path d="M19 4h3v6h-3z" fill="#9b5a3c" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Chimney -->
+  <path d="M2 14 14 3l12 11z" fill="#c4473a" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Roof -->
+  <path d="M12 17h5v8h-5z" fill="#3a6ea5" stroke="#1b1b1b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/> <!-- Door -->
+</svg> <!-- End of the icon -->

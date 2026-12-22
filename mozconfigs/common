@@ -1,0 +1,15 @@
+# common: build settings shared by the Intel and Apple silicon versions.
+ac_add_options --enable-application=browser # Build the desktop browser.
+ac_add_options --with-branding=browser/branding/lodestar # Use our names and icons.
+ac_add_options --with-distribution-id=dev.pages.lodestar-navigator # First part of the macOS bundle ID.
+ac_add_options --with-app-name=lodestar # Name of the program file inside the app.
+ac_add_options --with-app-basename=Lodestar # Name of the profile folder in Application Support.
+ac_add_options --enable-bootstrap # Let the build fetch the exact tool versions Mozilla uses.
+ac_add_options --enable-release # Build with release-quality settings.
+ac_add_options --enable-optimize # Optimise for speed.
+ac_add_options --disable-debug # Leave out developer checks.
+ac_add_options --disable-debug-symbols # Leave out symbols, which saves disk space and time.
+ac_add_options --disable-tests # Leave out Mozilla's test programs.
+ac_add_options --disable-updater # Mozilla's updates would replace Lodestar with Firefox.
+ac_add_options --disable-crashreporter # Crash reports would go to Mozilla, who can't fix our build.
+ac_add_options --enable-update-channel=release # Behave like a release, not a test version.
