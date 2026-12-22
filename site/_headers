@@ -1,8 +1,8 @@
 # _headers: security headers that Cloudflare Pages adds to every reply.
 # Apply the rules below to every path.
 /*
-  # Load files only from this site, and run no scripts.
-  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  # Load files only from this site, plus the screenshot from GitHub, and run no scripts.
+  Content-Security-Policy: default-src 'none'; style-src 'self'; img-src 'self' https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   # Never guess file types.
   X-Content-Type-Options: nosniff
   # Tell other sites only which domain a visitor came from.
